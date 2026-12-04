@@ -2,8 +2,6 @@
 
 <p align="center"><img src="Sculkin%20BANNER.png" alt="Sculkin banner" width="560" /></p>
 
-<img src="Sculkin%20LOGO.png" alt="Sculkin logo" width="180" />
-
 # Sculkin
 
 ### MINECRAFT · SCULK COMPANION MOD
